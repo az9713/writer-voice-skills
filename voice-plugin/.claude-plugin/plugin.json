@@ -1,0 +1,9 @@
+{
+  "name": "voice-plugin",
+  "description": "Build, audit, and maintain persona-based writing voice profiles for Claude.",
+  "version": "1.0.0",
+  "author": {
+    "name": "Simon"
+  },
+  "homepage": "https://www.youtube.com/watch?v=Hd0AH6k21iI"
+}
